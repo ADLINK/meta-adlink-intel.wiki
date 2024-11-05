@@ -63,7 +63,7 @@ Modify the local.conf file as per SEMA controller in your board
 
 Edit the local.conf as below 
 ```sh
-#vi conf/local.conf
+$ vi conf/local.conf
 ```
 
 SEMA - EC Controller
