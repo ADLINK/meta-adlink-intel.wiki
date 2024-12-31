@@ -1,3 +1,10 @@
+<a><img width="25" height="25" src="https://img.icons8.com/external-goofy-solid-kerismaker/96/external-Operating-System-computer-hardware-goofy-solid-kerismaker.png" alt="external-Operating-System-computer-hardware-goofy-solid-kerismaker"/> Download OS</a>
+----
+The pre-built Yocto OS image file can be downloaded by clicking below links. A single image can be used in all the x86 Intel modules.
+
+- [Scarthgap]()
+- [Kirkstone]()
+
 <a><img src="https://findicons.com/files/icons/2711/free_icons_for_windows8_metro/128/usb_disconnected.png" width="25px"> USB Drive Deployment</a>
 ----
 
