@@ -10,7 +10,7 @@ The pre-built Yocto OS image file can be downloaded by clicking below links. A s
 
 ### There are two types of Linux image formats for the deployment
 
-**1. Using "hddimg" format under Linux environment:**
+**1. Using "wic" format under Linux environment:**
 
    1.1 Enter the following command and identify your USB drive :
 
@@ -20,9 +20,9 @@ The pre-built Yocto OS image file can be downloaded by clicking below links. A s
 
    1.2 Enter the following command to deploy the image to your USB drive:
 
-	sudo dd if="image name" of="your device name" 
+	sudo dd if=<image_name> of=<usb_dev_name> status=progress && sync 
 	sync
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note: For example, sudo dd if=adlink-liveimage-x86-intel-corei7-64.hddimg of=/dev/sdb
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Note: For example, sudo dd if=adlink-liveimage-x86-intel-corei7-64.wic of=/dev/sdb
 
    1.3 After completed, take USB drive to plug into your target platform. Then, please go BIOS Menu
        <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to configure USB drive as the first bootable device.
