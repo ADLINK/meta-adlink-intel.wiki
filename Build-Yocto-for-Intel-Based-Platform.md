@@ -61,12 +61,6 @@ $ repo sync
 $ CONF=adlink source adlink-intel-setup-release.sh -b <build-dir>
 ```
 
-Please check the SEMA controller in your board, please check below details 
-
-| **SEMA® - EC controller**                        | **SEMA® - TivaBMC controller** |
-| :----------------------------------------------------------- | :------------------------------------------------------------ |
-| - cExpress-TL , cExpress-EL, cExpress-AR<br>- Express-ID7, Express-ADP, Express-TL <br>- COM-HPC-cADP, COM-HPC-sIDH <br>- LEC-EL <br>- NanoX-EL                | - Express-CF/CFE, Express-KL/KLE, Express-SL/SLE, Express-DN7, Express-BD7 <br>- cExpress-WL, cExpress-KL, cExpress-SL, cExpress-AL<br>- nanoX-AL<br>- LEC-AL<br>- Q7-AL<br>- LEC-PX30 |
-
 Modify the local.conf file as per SEMA controller in your board 
 
 Edit the local.conf as below 
