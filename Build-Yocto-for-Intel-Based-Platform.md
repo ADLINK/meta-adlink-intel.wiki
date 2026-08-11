@@ -44,12 +44,12 @@ $ cd intel-yocto-bsp
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/kkraman02/adlink-manifest) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest) you can find the available branches and manifest files.
 
-kirkstone branch
+wrynose branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b intel-yocto-kirkstone -m adlink-x86-bit_v1.1.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b intel-yocto-wrynose -m adlink-x86-bit_v1.0.xml
 $ repo sync
 $ CONF=adlink source adlink-intel-setup-release.sh -b <build-dir>
 ```
